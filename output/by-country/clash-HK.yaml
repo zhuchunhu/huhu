@@ -18,7 +18,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: 156.245.232.239
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - xiaohe
   type: ss
   server: 27.124.5.86

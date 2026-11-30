@@ -24,20 +24,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇮🇷 IR 03 - xiaohe
-  type: vless
-  server: 37.32.44.76
-  port: 443
-  uuid: deadfa24-decd-53ed-b188-17df774f2c56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: asset.aparat.com
-  network: ws
-  ws-opts:
-    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
-    headers:
-      Host: vod.ufduiudud.site
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇮🇷 IR 01 - xiaohe
   - 🇮🇷 IR 02 - xiaohe
-  - 🇮🇷 IR 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇮🇷 IR 01 - xiaohe
   - 🇮🇷 IR 02 - xiaohe
-  - 🇮🇷 IR 03 - xiaohe
 rules:
 - MATCH,PROXIES
